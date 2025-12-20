@@ -2,6 +2,7 @@
 const path = require("path");
 
 const app = express();
+
 // frontend folder serve karo
 app.use(express.static(path.join(__dirname, "../frontend")));
 
@@ -15,3 +16,4 @@ app.listen(3000, () => {
 
 });
 });
+
